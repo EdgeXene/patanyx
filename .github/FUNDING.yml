@@ -1,0 +1,8 @@
+# Sponsor button configuration for this repository.
+# Docs: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+#
+# Donations go through EdgeXene's donate page, which hands off to Stripe. It is
+# not one of GitHub's first-class funding platforms, so it goes under `custom`
+# (which accepts up to four URLs).
+
+custom: ["https://edgexene.io/donate"]
